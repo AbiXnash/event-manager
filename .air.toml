@@ -7,10 +7,9 @@ tmp_dir = "tmp"
 
 [build]
   args_bin = []
-  bin = "./tmp/event-manager"
   cmd = "go build -o ./tmp/event-manager ./internals/cmd"
   delay = 1000
-  entrypoint = ["./tmp/event-manager"]
+  entrypoint = "./tmp/event-manager"
   exclude_dir = ["tmp", "vendor", "testdata"]
   exclude_file = []
   exclude_regex = ["_test.go"]
@@ -54,5 +53,5 @@ tmp_dir = "tmp"
   proxy_port = 0
 
 [screen]
-  clear_on_rebuild = false
+  clear_on_rebuild = true
   keep_scroll = true
