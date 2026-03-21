@@ -1,14 +1,17 @@
-package main
+package server
 
 import (
 	"context"
 	"os"
 	"strings"
 
+	logger "github.com/AbiXnash/event-manager/utils"
 	"github.com/joho/godotenv"
 	"github.com/labstack/echo/v5"
 	"github.com/labstack/echo/v5/middleware"
 )
+
+var log = logger.GetInstance()
 
 func Start() {
 	port := getServerPort()
