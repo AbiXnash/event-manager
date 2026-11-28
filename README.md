@@ -23,4 +23,3 @@ Or with live reload: `air` (builds `./tmp/event-manager` from `./internals/cmd`,
 | `internals/cmd/main.go` | Entry point |
 | `internals/server/server.go` | Reads `PORT` and starts Echo with the request logger |
 | `utils/logger.go` | Shared zap logger (`logger.GetInstance()`) |
-| `cmd` | A compiled macOS binary that got committed. It isn't source; rebuild it with `go build -o cmd ./internals/cmd` |
